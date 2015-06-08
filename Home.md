@@ -3,4 +3,4 @@
 
 - Myo의 시작
     - [[http://getmyo.com/start]] 접속하여 펌웨어 다운로드 설치.
-- ![](http://postfiles8.naver.net/20150127_7/pathemata720_1422338885254oPQxa_JPEG/Start_Guide.jpg)
+- ![](http://postfiles8.naver.net/20150127_7/pathemata720_1422338885254oPQxa_JPEG/Start_Guide.jpg?type=w2)
