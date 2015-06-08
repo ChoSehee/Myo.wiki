@@ -3,7 +3,8 @@
 
 - Lua 편집기 : notepad++ 추천 Download [Notepad++](https://notepad-plus-plus.org/)
 
-`scriptId = 'com.thalmic.examples.myfirstscript'
+>
+scriptId = 'com.thalmic.examples.myfirstscript'
 scriptTitle = "My First Script"
 scriptDetailsUrl = ""
  
@@ -78,4 +79,5 @@ function conditionallySwapWave(pose)
         end
     end
     return pose
-end`
+end
+>
