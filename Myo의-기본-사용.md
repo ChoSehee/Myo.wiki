@@ -1,0 +1,1 @@
+- ![](http://postfiles2.naver.net/20150127_17/pathemata720_1422351702538wXW4q_GIF/Gesture-wave-left.gif?type=w2)
